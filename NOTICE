@@ -1,0 +1,27 @@
+grudge-rag
+https://github.com/Yileli-ui/grudge-rag
+
+This project is an adaptation of:
+
+  anima-rag
+  Author: Ellina (GitHub: Ellinav)
+  Source: https://github.com/Ellinav/anima-rag
+  License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+           https://creativecommons.org/licenses/by-nc/4.0/
+
+Changes up to version 0.2 (commit 4ee45d1) were merged.
+
+The original material has been modified. Main changes:
+
+- Renamed to grudge-rag (plugin id, routes, log prefixes).
+- Rank fusion fixes (timeline position is no longer treated as a rank; multi-library
+  RRF with namespaced keys), rerank and retrieval error classification with cooldown.
+- Embedding identity checks: libraries record their embedding model and dimension;
+  mixed-dimension libraries are detected and skipped or warned about.
+- BM25 fixes (stale slice removal by batch).
+- Path validation for library names.
+- Incident log (data/incidents.jsonl) with rotation and a read-only query route.
+- Unit tests under tests/.
+
+This adaptation is also licensed under CC BY-NC 4.0 (see LICENSE.txt). It is not
+affiliated with or endorsed by the original author.
